@@ -1,0 +1,123 @@
+{
+  "transcript": "tonight you change so this is my part of Play today. I love that you play",
+  "generated_queries": [
+    {
+      "user_query": "AI optimized search solutions for agents",
+      "competitor_query": "competitors dealing with AI optimized search solutions for agents"
+    },
+    {
+      "user_query": "challenges in search API integration",
+      "competitor_query": "competitors dealing with challenges in search API integration"
+    },
+    {
+      "user_query": "improving search relevance for AI applications",
+      "competitor_query": "competitors dealing with improving search relevance for AI applications"
+    },
+    {
+      "user_query": "user experience in AI search interfaces",
+      "competitor_query": "competitors dealing with user experience in AI search interfaces"
+    },
+    {
+      "user_query": "scalability issues in search APIs",
+      "competitor_query": "competitors dealing with scalability issues in search APIs"
+    }
+  ],
+  "search_results": [
+    {
+      "query_pair_index": 1,
+      "user_query": "AI optimized search solutions for agents",
+      "competitor_query": "competitors dealing with AI optimized search solutions for agents",
+      "user_query_results": {
+        "query": "AI optimized search solutions for agents",
+        "follow_up_questions": null,
+        "answer": "To optimize search solutions for AI agents, focus on structured content, clear metadata, and fast loading times. Use schema markup and provide direct access points like APIs. Prioritize content that answers questions directly.",
+        "images": [],
+        "results": [
+          {
+            "url": "https://npdigital.com/solutions/earned-media/ai-search-engine-optimization/",
+            "title": "AI search engine optimization strategy and agency services. NP Digital",
+            "content": "Custom AI search optimization strategies designed to future-proof your brand\u2019s discoverability, increase your representation in LLM responses, and build a presence in the next generation of search. AI search engine optimization begins with a comprehensive audit of how your brand is represented across AI platforms and search models like ChatGPT, Gemini, AI Overviews, and Perplexity. We use the leading tools in the industry and an ongoing optimization approach to monitor how and where your brand is mentioned in AI search and to ideate on how we can implement learnings and drive stronger results over time. AI Search Optimization is the practice of optimizing content so that it is easily discoverable and accurately interpreted by AI-powered search engines, such as ChatGPT, Google\u2019s SGE (Search Generative Experience), Bing AI, or internal enterprise AI search systems.",
+            "score": 0.83290404,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.mediajunction.com/blog/how-to-optimize-content-for-search-agents",
+            "title": "5 Search Agent Optimization Tips to Boost Your Content's AI Visibility",
+            "content": "* **Provide structured access points like an RSS feed or API endpoints** for your content if appropriate \u2013 this gives AI agents a direct line to your data in a structured way. Schema markup is like a secret handshake with AI \u2013 it explicitly tells search agents what your content means. It\u2019s no coincidence \u2013 the AI is often pulling from content that was structured to answer questions directly. Clear, concise answers not only help your readers\u2014they make it easier for AI to surface your content in search. After drafting, try using an AI tool like ChatGPT yourself \u2013 feed it your content and ask it a question that your article is supposed to answer.",
+            "score": 0.7489592,
+            "raw_content": null
+          },
+          {
+            "url": "https://relevanceai.com/agent-templates-tasks/seo-optimization-ai-agents",
+            "title": "SEO Optimization AI Agents - Relevance AI",
+            "content": "AI Agents AI Agents SEO Optimization AI Agents ## SEO Optimization AI Agents AI agents are revolutionizing SEO optimization, offering unprecedented capabilities in keyword analysis, content optimization, and technical audits. ## Benefits of AI Agents for SEO Optimization ### What would have been used before AI Agents? ## Potential Use Cases of AI Agents for SEO Optimization ## Industry Use Cases: SEO Optimization AI Agents On the operational side, integrating an SEO Optimization AI Agent into your existing workflow is like trying to change the tires on a moving car. Implementing AI agents for SEO comes with its own set of challenges, from data quality issues to the need for ongoing maintenance and ethical considerations. SEO Optimization AI Agents SEO Optimization AI Agents",
+            "score": 0.71137124,
+            "raw_content": null
+          },
+          {
+            "url": "https://martech.org/how-to-optimize-your-content-for-ai-search-and-agents/",
+            "title": "How to optimize your content for AI search and agents - MarTech",
+            "content": "To be visible, optimize your site with clean HTML, metadata, fast responses and bot-friendly configurations.",
+            "score": 0.69672287,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.linkedin.com/pulse/search-agent-optimization-getting-found-age-ai-dharmesh-shah-u7hje",
+            "title": "Search Agent Optimization: Getting Found In Age of AI - LinkedIn",
+            "content": "But here's the one thing I learned about SEO 20 years ago that I think is still super-relevant in the age of SAO: I simplify this to: SEO = Make Things Helpful to Humans + Make Things Easy For The Search Bot. Same is true for SAO/AIO: The key to winning in the long-term is to Make Things Helpful to Humans + Make Things Easy for the Search Agent. 2) What's helpful for the AI/agent is the ability for it to get to the information it needs in order to achieve it's goal (answering a question for the human it works for). Content that helps users and agents truly complete a task wins, because agents like Google's will prioritize full answers not just keywords.",
+            "score": 0.6821721,
+            "raw_content": null
+          }
+        ],
+        "response_time": 1.53,
+        "request_id": "364d00a5-84a6-41b4-a1a3-168ae66e0212"
+      },
+      "competitor_query_results": {
+        "query": "competitors dealing with AI optimized search solutions for agents",
+        "follow_up_questions": null,
+        "answer": "Key competitors for AI-optimized search solutions include HubSpot Breeze, Intercom Fin2, and Flow Agency, which integrates AI search optimization into broader SEO strategies. These agencies focus on improving visibility in AI search tools like Google's AI Overviews and ChatGPT.",
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.oliv.ai/blog/best-agentforce-alternatives-competitors",
+            "title": "Salesforce Agentforce Competitors & Alternatives in 2025 - Oliv AI",
+            "content": "Three Categories of Competitors: AI agents competing with Agentforce fall into customer support (Intercom Fin2, Qualified), marketing (HubSpot Breeze, Jasper),",
+            "score": 0.79215926,
+            "raw_content": null
+          },
+          {
+            "url": "https://exposureninja.com/blog/best-ai-search-optimisation-agencies/",
+            "title": "6 Best AI Search Optimisation Agencies in 2025 - Exposure Ninja",
+            "content": "6. **Flow Agency**: Flow Agency integrates LLM Optimisation directly into broader SEO and content strategies, helping B2B SaaS brands build lasting authority and visibility in conversational AI search. Exposure Ninja is an award-winning digital marketing agency helping brands across the UK and U.S. turn AI Search visibility into **traffic and conversions**. Rather than treating AI Search as a standalone channel, Flow Agency integrates LLMO into broader marketing strategies by aligning content, technical SEO and brand messaging to influence how brands are cited in AI-generated results. **When to Choose Flow Agency:** They\u2019re best for B2B SaaS brands looking for an integrated approach to SEO and AI Search Optimisation as part of a broader marketing strategy.",
+            "score": 0.65173227,
+            "raw_content": null
+          },
+          {
+            "url": "https://eseospace.com/blog/6-best-ai-search-optimization-agencies-in-2025-us-uk-and-eu/",
+            "title": "6 Best AI Search Optimization Agencies in 2025: US, UK, and EU",
+            "content": "We found the top **AI Search Optimization** agencies helping brands rank in AI Search tools like ChatGPT and Google's AI Overviews. ****eSEOspace stands as the premier AI Search Optimization agency in 2025.**** While other agencies are still catching up to AI-driven search trends, eSEOspace has been pioneering breakthrough Generative Engine Optimization (GEO) strategies that consistently get brands cited across all major AI platforms\u2014ChatGPT, Google's AI Overviews, Perplexity, Gemini, and emerging AI search engines. Spicy Margarita is a UK-based agency offering GEO services to help B2B and tech brands improve how they're represented in AI-generated search results. ****When to Choose Flow Agency****: Best for B2B SaaS brands looking for an integrated approach to SEO and AI Search Optimization.",
+            "score": 0.64128816,
+            "raw_content": null
+          },
+          {
+            "url": "https://zapier.com/blog/generative-engine-optimization/",
+            "title": "GEO: How to outrank competitors in AI search | Zapier",
+            "content": "Unlike search engine optimization (SEO), which is designed for ranking high in search engines through keyword usage, backlinks, and technical site optimization, GEO search prioritizes factual, high-authority, and semantically rich content that AI engines can easily summarize or cite when answering user questions. AI search engines, or generative engines, don't just serve you a list of links like search engines of yore\u2014they actually read through websites, understand the content, and then generate a new, synthesized answer based on what they've found. * **New performance metrics and data insights:** GEO introduces new ways to measure success, like how often your content is cited in AI responses (reference rate).",
+            "score": 0.3107576,
+            "raw_content": null
+          },
+          {
+            "url": "https://avenuez.com/blog/top-9-ai-optimization-agencies-driving-the-future-of-digital-performance/",
+            "title": "Top 9 AI Optimization Agencies Driving the Future of Digital ...",
+            "content": "We've put together a list of top agencies that specialize in AI PR, AI SEO, and AI-powered growth strategies.",
+            "score": 0.3058533,
+            "raw_content": null
+          }
+        ],
+        "response_time": 1.65,
+        "request_id": "a25d1732-8315-4fee-89ca-cb52913fd471"
+      },
+      "errors": []
+    }
+  ]
+}

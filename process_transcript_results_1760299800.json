@@ -1,0 +1,123 @@
+{
+  "transcript": "So first of all, thank you for taking time to chat today. Hi my agent workflow, it's really impressive. First relevance is way higher from what you get with tradition. It's much more. but I'm actually looking for when I'm building integrations and elements. With performance I have one issue though. the output loads extremely slowly and switching between So it definitely gets a little bit frustrating, but... I think the design is also really clean and modern. the main buttons which are like run search and I've analyzed how to stand out very much when I first started using Teclo. I consider running the child we features. again around and figure out what to click. You know, could help. I don't like scanning for things. I don't feel when I want to run. Yeah, thanks. Have a good one. Bye.",
+  "generated_queries": [
+    {
+      "user_query": "AI search API performance optimization techniques",
+      "competitor_query": "competitors dealing with AI search API performance optimization"
+    },
+    {
+      "user_query": "improving output load times in search APIs",
+      "competitor_query": "competitors dealing with output load times in search APIs"
+    },
+    {
+      "user_query": "best practices for user interface design in search applications",
+      "competitor_query": "competitors dealing with user interface design in search applications"
+    },
+    {
+      "user_query": "enhancing user experience in search workflows",
+      "competitor_query": "competitors dealing with user experience in search workflows"
+    },
+    {
+      "user_query": "features that improve search functionality in AI agents",
+      "competitor_query": "competitors dealing with features that improve search functionality in AI agents"
+    }
+  ],
+  "search_results": [
+    {
+      "query_pair_index": 1,
+      "user_query": "AI search API performance optimization techniques",
+      "competitor_query": "competitors dealing with AI search API performance optimization",
+      "user_query_results": {
+        "query": "AI search API performance optimization techniques",
+        "follow_up_questions": null,
+        "answer": "To optimize AI search API performance, focus on query optimization, use efficient indexing, and monitor latency metrics. Implement real-time monitoring for timely issue resolution.",
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.linkedin.com/pulse/performance-optimization-azure-ai-search-best-practices-hetal-mehta-wczdf",
+            "title": "Performance Optimization in Azure AI Search \u2013 Best Practices",
+            "content": "# Performance Optimization in Azure AI Search \u0080\u0093 Best Practices and Code Samples Unlock faster search performance and better AI insights with practical strategies and code examples Azure AI Search enables fast, scalable search and data exploration capabilities. * How Azure AI Search works Azure AI Search consists of: Optimizing Azure AI Search improves speed, accuracy, and user experience. Need help optimizing Azure AI Search? * Revolutionizing Document Management: How AI and Azure Vector Search Empowered Academic & Financial Digitization at Scale  ### Revolutionizing Document Management: How AI and Azure Vector Search Empowered Academic & Financial Digitization at Scale * ### Microsoft Azure AI Impact on Business Intelligence: From Data to Decisions, how Azure AI Drives Business Intelligence",
+            "score": 0.767638,
+            "raw_content": null
+          },
+          {
+            "url": "https://blog.axway.com/learning-center/apis/api-trends/ai-predictive-analytics",
+            "title": "Boost API Performance with AI Predictive Analytics - Axway Blog",
+            "content": "AI predictive analytics helps optimize API performance by proactively identifying and resolving potential issues. Machine learning enables real-",
+            "score": 0.7116118,
+            "raw_content": null
+          },
+          {
+            "url": "https://totheweb.com/blog/ai-search-optimization-guide/",
+            "title": "AI Search Optimization Guide: Everything You Need to Know",
+            "content": "Our comprehensive guide on AI Search Optimization, designed to enhance your content's performance on AI-driven search engines like ChatGPT and Bing Copilot.",
+            "score": 0.6889923,
+            "raw_content": null
+          },
+          {
+            "url": "https://docs.perplexity.ai/guides/search-best-practices",
+            "title": "Best Practices - Perplexity",
+            "content": "This guide covers essential best practices for getting the most out of Perplexity\u2019s Search API, including query optimization techniques and efficient async usage patterns for high-performance applications.",
+            "score": 0.6862234,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.getfocal.co/post/ai-search-latency-metrics-monitoring-and-optimization-guide",
+            "title": "AI Search Latency Metrics: Monitoring & Optimization Guide - Focal",
+            "content": "AI search latency is a complex issue that impacts user experience and system performance. | AI model inference | Time for the AI model to process the query and data | 100-5000 ms | To measure and improve AI search performance, it's crucial to track key latency metrics. To further cut down AI search response times, we can use more complex techniques. To improve AI search latency, you need to set up effective benchmarks and understand the results. Real-time monitoring and alerts are key to managing AI search latency effectively. To set up real-time monitoring for AI search latency: * **Latency components**: Understanding the parts that make up AI search latency, including Time to First Token (TTFT) and Time Per Output Token (TPOT).",
+            "score": 0.6530611,
+            "raw_content": null
+          }
+        ],
+        "response_time": 1.29,
+        "request_id": "cf74c252-454f-479a-aafb-71860fb55497"
+      },
+      "competitor_query_results": {
+        "query": "competitors dealing with AI search API performance optimization",
+        "follow_up_questions": null,
+        "answer": "Competitors in AI search API performance optimization include eSEOspace, Semrush, and Omniscient Digital. These companies offer tools to track and improve AI search visibility.",
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.getpassionfruit.com/blog/ai-visibility-benchmarking-competitors-guide",
+            "title": "AI Visibility Benchmarking: Track & Beat Competitors",
+            "content": "Master AI visibility benchmarking with proven tools and strategies. Track competitor performance, optimize content, and dominate AI search",
+            "score": 0.560566,
+            "raw_content": null
+          },
+          {
+            "url": "https://eseospace.com/blog/6-best-ai-search-optimization-agencies-in-2025-us-uk-and-eu/",
+            "title": "6 Best AI Search Optimization Agencies in 2025: US, UK, and EU",
+            "content": "We found the top **AI Search Optimization** agencies helping brands rank in AI Search tools like ChatGPT and Google's AI Overviews. ****eSEOspace stands as the premier AI Search Optimization agency in 2025.**** While other agencies are still catching up to AI-driven search trends, eSEOspace has been pioneering breakthrough Generative Engine Optimization (GEO) strategies that consistently get brands cited across all major AI platforms\u2014ChatGPT, Google's AI Overviews, Perplexity, Gemini, and emerging AI search engines. Spicy Margarita is a UK-based agency offering GEO services to help B2B and tech brands improve how they're represented in AI-generated search results. ****When to Choose Flow Agency****: Best for B2B SaaS brands looking for an integrated approach to SEO and AI Search Optimization.",
+            "score": 0.4746074,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.semrush.com/blog/ai-optimization-tools/",
+            "title": "The 9 Best AI Optimization Tools (Our Top Picks) - Semrush",
+            "content": "An AI optimization tool is a piece of software that shows you how large language models (LLMs) like ChatGPT, Gemini, and Perplexity mention your brand in their answers and helps you improve your presence. Semrush Enterprise AIO is a comprehensive AI optimization tool that tracks how your brand appears across major AI platforms like ChatGPT, Google, Perplexity, and Gemini. * **Visibility report**: Tracks how often your brand appears in AI responses and shows which specific queries trigger mentions of your company. The tool works by running specific prompts across AI platforms and tracking when your brand gets mentioned. The best AI optimization tools for enterprise use include Semrush Enterprise AIO, which provides comprehensive AI visibility tracking and competitor benchmarking.",
+            "score": 0.28220657,
+            "raw_content": null
+          },
+          {
+            "url": "https://beomniscient.com/blog/generative-engine-optimization-tools/",
+            "title": "The 8 Best Generative Engine Optimization (GEO) Tools for AI ...",
+            "content": "The 8 Best Generative Engine Optimization (GEO) Tools for AI Search [2025] - Omniscient Digital The 8 Best Generative Engine Optimization (GEO) Tools for AI Search [2025] **Best For:**Blending traditional SEO insights with AI search performance With tools to analyze keyword density and visibility in both traditional and AI-driven search, it helps you adapt existing content to meet the needs of AI-generated responses. AI search engines quickly change how customers discover brands, content, and products. These platforms help marketers track performance from AI search engines using real-time analytics, visibility metrics, and actionable insights. By integrating GEO insights into your existing marketing tools, you can improve search visibility, level up your digital content optimization, and reshape existing content to match what AI systems are surfacing.",
+            "score": 0.2716535,
+            "raw_content": null
+          },
+          {
+            "url": "https://www.singlegrain.com/search-everywhere-optimization/14-best-enterprise-ai-seo-performance-tracking-services-in-2025-complete-guide/",
+            "title": "14 Best Enterprise AI SEO Performance Tracking Services in 2025",
+            "content": "Marketing 101  Marketing Strategy  Content Marketing  Single Grain > Search Everywhere Optimization > 14 Best Enterprise AI SEO Performance Tracking Services in 2025: Complete Guide Read This Next Atlanta\u2019s Top 10 Technical SEO Agencies for Enterprise-Grade Websites in 2025 Discover Atlanta's leading technical SEO agencies for enterprise websites in 2025. Read Article Seattle\u2019s Top 10 Marketing Automation Agencies for Enterprise Efficiency in 2025 Discover Seattle's leading marketing automation agencies for enterprise efficiency in 2025. Read Article Miami\u2019s 5 Best Global SEO Agencies for Expanding Your Market Share in 2025 Discover Miami's top 5 global SEO agencies for international expansion in 2025. Expert analysis of proven strategies, ROI-focused campaigns, and market share growth solutions. Read Article Join 15,000+ marketers getting proven strategies",
+            "score": 0.23967884,
+            "raw_content": null
+          }
+        ],
+        "response_time": 1.62,
+        "request_id": "04208eda-c686-445d-902b-11a1ec67c4c8"
+      },
+      "errors": []
+    }
+  ]
+}
